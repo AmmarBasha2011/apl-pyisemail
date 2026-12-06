@@ -1,0 +1,20 @@
+{
+  "name": "pyisemail",
+  "package": "pyIsEmail",
+  "version": "1.0.0",
+  "title": "مكتبة pyisemail — مكتبة pyisemail للغة APL للغة APL",
+  "description": "مكتبة pyisemail للغة APL. كلمات عربية للغة APL تلف حزمة pyisemail.",
+  "entry": "pyisemail_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyIsEmail"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyisemail"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyisemail"
+}
