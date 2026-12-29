@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة pyisemail للغة APL
 
 مكتبة pyisemail للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyisemail`.
